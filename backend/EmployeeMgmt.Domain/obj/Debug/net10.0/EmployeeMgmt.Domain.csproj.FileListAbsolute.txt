@@ -1,0 +1,11 @@
+E:\Task management\backend\EmployeeMgmt.Domain\bin\Debug\net10.0\EmployeeMgmt.Domain.deps.json
+E:\Task management\backend\EmployeeMgmt.Domain\bin\Debug\net10.0\EmployeeMgmt.Domain.dll
+E:\Task management\backend\EmployeeMgmt.Domain\bin\Debug\net10.0\EmployeeMgmt.Domain.pdb
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\EmployeeMgmt.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\EmployeeMgmt.Domain.AssemblyInfoInputs.cache
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\EmployeeMgmt.Domain.AssemblyInfo.cs
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\EmployeeMgmt.Domain.csproj.CoreCompileInputs.cache
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\EmployeeMgmt.Domain.dll
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\refint\EmployeeMgmt.Domain.dll
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\EmployeeMgmt.Domain.pdb
+E:\Task management\backend\EmployeeMgmt.Domain\obj\Debug\net10.0\ref\EmployeeMgmt.Domain.dll
